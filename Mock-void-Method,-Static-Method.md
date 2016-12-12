@@ -1,4 +1,5 @@
- doReturn()|doThrow()| doAnswer()|doNothing()|doCallRealMethod() family of methods
+##  doReturn()|doThrow()| doAnswer()|doNothing()|doCallRealMethod() family of methods
+
 Stubbing void methods requires a different approach from when(Object) because the compiler does not like void methods inside brackets...
 Use doThrow() when you want to stub a void method with an exception:
 
@@ -27,6 +28,10 @@ doNothing()
 
 doCallRealMethod()
 
-These methods can be combined like:
+**These methods can be combined like:**
 
 Mockito.doThrow(new Exception()).doNothing().when(instance).methodName();
+
+## Mock Util Class with Static Methods:
+
+use **PowerMockito.mockStatic(instance);**
