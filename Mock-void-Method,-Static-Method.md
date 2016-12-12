@@ -2,10 +2,11 @@
 Stubbing void methods requires a different approach from when(Object) because the compiler does not like void methods inside brackets...
 Use doThrow() when you want to stub a void method with an exception:
 
-`doThrow(new RuntimeException()).when(mockedList).clear();
+`doThrow(new RuntimeException()).when(mockedList).clear();`
 
-   //following throws RuntimeException:
-   mockedList.clear();`
+`//following throws RuntimeException:`
+
+`mockedList.clear();`
  
 You can use doThrow(), doAnswer(), doNothing(), doReturn() and doCallRealMethod() in place of the corresponding call with when(), for any method. It is necessary when you
 * stub void methods
