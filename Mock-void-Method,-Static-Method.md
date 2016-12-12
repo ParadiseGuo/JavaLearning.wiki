@@ -26,3 +26,6 @@ doAnswer(Answer)
 doNothing()
 
 doCallRealMethod()
+
+These methods can be combined like:
+Mockito.doThrow(new Exception()).doNothing().when(instance).methodName();
