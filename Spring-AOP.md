@@ -4,6 +4,9 @@ Spring有如下两种选择来定义切入点和增强处理：
 * 基于annotation的零配置当时：使用@Aspect，@Pointcut等annotation来标注切入点和增强处理
 * 基于XML配置文件的管理方式：使用Spring配置文件来定义切入点和增强点
 
+## OOP和AOP的关系
+  OOP针对业务处理过程的实体（Dog、Cat、Duck）及其属性和行为（run）进行抽象封装，以获得更加清晰高效的逻辑单元划分。而AOP则是针对业务处理过程中（run或jump）的切面（command和award）进行提取，它所面对的是处理过程中的某个步骤或阶段，以获得逻辑过程中各部分之间低耦合性的隔离效果。这两种设计思想在目标上有着本质的差异。
+
 ## 1.基于Annotation的零配置方式
 （1） 首先启用Spring对_@AspectJ_切面配置的支持。
 
