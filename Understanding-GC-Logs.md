@@ -22,7 +22,9 @@ The above short snippet from the GC logs exposes a lot of information about what
  11. **[Times: user=0.06 sys=0.00, real=0.06 secs]** – Duration of the GC event, measured in different categories:
 
 *user* – Total CPU time that was consumed by Garbage Collector threads during this collection
+
 *sys* – Time spent in OS calls or waiting for system event
+
 *real* – Clock time for which your application was stopped. As Serial Garbage Collector always uses just a single thread, real time is thus equal to the sum of user and system times.
 
 From the above snippet we can understand exactly what was happening with memory consumption inside the JVM during the GC event. Before this collection heap usage totaled at 1,619,346K. Out of this amount, the Young generation consumed 629,119K. From this we can calculate the Old generation usage being equal to 990,227K.
